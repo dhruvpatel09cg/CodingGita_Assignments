@@ -26,6 +26,34 @@ let quotes = [
     {
         quote: "Dream isn't what you see in sleep, dream is something that doesn't let you sleep",
         author: "A P J Abdul Kalam"
+    },
+    {
+        quote: "Dream, dream, dream. Dreams transform into thoughts and thoughts result in action.",
+        author: "Dr. A.P.J. Abdul Kalam"
+    },
+    {
+        quote: "Life is all about a card game. Choosing the right cards is not in our hand, but playing well with the cards in hand is.",
+        author: "Bal Gangadhar Tilak"
+    },
+    {
+        quote: "Take risks in your life. If you win, you can lead. If you lose, you can guide.",
+        author: "Swami Vivekananda"
+    },
+    {
+        quote: "Excellence happens not by accident. It is a process.",
+        author: "Dr. A.P.J. Abdul Kalam"
+    },
+    {
+        quote: "A nation's culture resides in the hearts and in the soul of its people.",
+        author: "Mahatma Gandhi"
+    },
+    {
+        quote: "Swaraj is my birthright and I shall have it.",
+        author: "Bal Gangadhar Tilak"
+    },
+    {
+        quote: "Where the mind is without fear and the head is held high.",
+        author: "Rabindranath Tagore"
     }
 ]
 

@@ -1,10 +1,12 @@
 let div = document.getElementById("div")
-div.addEventListener("keydown",color)
+document.addEventListener("keydown",color)
 
 function color(e){
-    if (e.key==` `){
-        div.style.backgroundColor = "green"
-    }else{
-        div.style.backgroundColor = `yellow`
+    let a = Math.floor(Math.random()*256)
+    let b = Math.floor(Math.random()*256)
+    let c = Math.floor(Math.random()*256)
+
+    if (e.key==" "){
+        div.style.backgroundColor = `rgb(${a},${b},${c})`
     }
 }
