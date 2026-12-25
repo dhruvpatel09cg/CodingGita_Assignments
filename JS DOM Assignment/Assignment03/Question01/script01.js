@@ -7,5 +7,5 @@ inp.addEventListener("input",()=>{
 })
 btn.addEventListener("click", ()=>{
     document.body.style.backgroundColor = localStorage.getItem("favColor")
-    dis.innerHTML = localStorage.getItem("favColor")
 })
+document.body.style.backgroundColor = localStorage.getItem("favColor")
